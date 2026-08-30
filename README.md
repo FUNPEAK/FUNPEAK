@@ -3,13 +3,17 @@
 
 
   
-<p align="center"><img width="80" height="46" alt="1783637067981317818361267643344" src="https://github.com/user-attachments/assets/e67aa1ab-9d7d-4f27-a7de-10654754b58f" />
- <img width="80" height="46" alt="17818801312785621560671898511284" src="https://github.com/user-attachments/assets/6cd04642-4885-435c-9c48-9780af88320c" /><img width="80" height="46" alt="17836371563057331678307532992003" src="https://github.com/user-attachments/assets/24174224-2564-4548-a76a-e5a6df0ec768" /> <img width="80" height="46" alt="17836374752367070620953785208201" src="https://github.com/user-attachments/assets/277f76e0-426f-40f1-8ca8-2cabce553001" />
+<p align="center"><img width="99" height="56" alt="17880988240535882280101961116922" src="https://github.com/user-attachments/assets/51312fcb-f584-45ab-8fb0-6d708982adf2" /><img width="100" height="60" alt="17880989976304883439150602795260" src="https://github.com/user-attachments/assets/f683b8ad-ba75-4f2f-a2bf-b9e96dd255b6" /> 
+<img width="95" height="51" alt="17880994228486389609234014094897" src="https://github.com/user-attachments/assets/0d6d67f8-09b4-408f-afc4-716d14fc0d84" />
+<img width="99" height="56" alt="17880995472917255471683800823409" src="https://github.com/user-attachments/assets/6d6a65ce-ce57-4da6-ab9d-0d7f1d2a5d1d" /><img width="99" height="56" alt="17880996489351577107761665844571" src="https://github.com/user-attachments/assets/ab6d27ae-ad31-4ee2-b445-20a0a2799005" /><img width="99" height="56" alt="1788099739646652290274441977005" src="https://github.com/user-attachments/assets/e2357a0c-d6e0-45cc-8690-968f17cdfadf" />
+
+
+
+
 
   
 
 
 
- [RENTRY](https://rentry.co/heartlesslover)<img width="30" height="30" alt="17836372689644834384022513925621" src="https://github.com/user-attachments/assets/b689ec5b-c321-4a48-9dc9-0e4762a25944" />
- [SP](https://heartlesslover.straw.page)
+
 
